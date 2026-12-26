@@ -1,0 +1,13 @@
+# Render Blueprint for a self-hosted Anisette v3 server.
+# This file belongs in the ROOT of YOUR FORK of Dadoum/anisette-v3-server
+# (Render reads the blueprint from the repo being deployed), not in this docs repo.
+# Copy it there, commit, then on Render: New + -> Blueprint, select your fork.
+# Alternative: skip this file entirely and fill the "New Web Service" form as
+# described in docs/anisette-render.md.
+services:
+  - type: web
+    name: my-anisette-v3 # any name; final URL: https://<name>.onrender.com
+    runtime: docker
+    plan: free
+    region: oregon # change to the Render region closest to you
+    branch: main
